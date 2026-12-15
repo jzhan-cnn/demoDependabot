@@ -4,7 +4,7 @@
 
 accompanistSwiperefresh = "0.20.0"
 activityCompose = "1.7.2"
-adtechSdk = "5.25.2"
+adtechSdk = "5.29.7"
 afAndroidSdk = "6.17.0"
 adobeAnalytics = "3.0.2"
 adobeCore = "3.3.0"
@@ -17,13 +17,13 @@ androidAnalytics = "6.12.1"
 androidRetrofuture = "1.7.1"
 androidxMacroBenchmark = "1.5.0"
 annotation = "1.8.1"
-appcompat = "1.6.1"
+appcompat = "1.7.1"
 assertkJvm = "0.25"
 authPicker = "2.23.1-2"
 benchmarkMacroJunit4 = "1.5.0"
 billingKtx = "9.1.0"
 biometric = "1.2.0-alpha04"
-boltPlaybackinfoResolver = "2.7.4"
+boltPlaybackinfoResolver = "2.10.17"
 bouquet = "1.1.2"
 browser = "1.4.0"
 composeBom = "2026.05.00"
@@ -38,7 +38,7 @@ googleid = "1.1.1"
 datastorePreferences = "1.1.7"
 desugar_jdk_libs = "2.1.5"
 espressoCore = "3.7.0"
-firebaseBom = "34.10.0"
+firebaseBom = "35.2.0"
 firebaseCrashlyticsGradle = "3.0.6"
 fragmentKtx = "1.6.1"
 fragmentCompose = "1.8.9"
@@ -47,9 +47,9 @@ glance = "1.1.1"
 glide = "5.0.5"
 glob = "0.9.0"
 googleServices = "4.5.0"
+gson = "2.10"
 gradle = "9.5.0"
 gradleTestRetry = "1.6.4"
-gson = "2.10"
 hilt = "2.60.1"
 hiltCompilerVersion = "1.3.0"
 hiltLifecycleViewmodelCompose = "1.3.0"
@@ -63,32 +63,32 @@ kotlinTestJunit = "2.4.10"
 kotlinxCollectionsImmutableJvm = "0.3.5"
 kotlinxCoroutines = "1.6.1"
 kotlinxSerializationJson = "1.3.3"
-ktorClientCore = "2.3.4"
-ktorClientOkhttp = "2.3.4"
+ktorClientCore = "3.6.0"
+ktorClientOkhttp = "3.6.0"
 landscapistGlide = "2.9.7"
 leakcanaryAndroidNoOp = "1.6.3"
 lifecycle = "2.6.2"
 lottieCompose = "6.7.1"
-beamNetwork = "0.11.6"
+beamNetwork = "0.14.8"
 mapbox = "11.18.0"
 material = "1.6.1"
 materialIconsExtended = "1.7.8"
 media3Exoplayer = "1.4.0"
 media3Session = "1.4.0"
 media3Ui = "1.4.0"
-mediaMelon = "2.20.1"
+mediaMelon = "2.27.5"
 mockitoCore = "5.21.0"
 mockitoKotlin = "6.2.3"
 mockk = "1.14.7"
-moshi = "1.15.0"
-moshiKotlinCodegen = "1.15.0"
-mux = "4.13.5"
+mux = "4.13.21"
 navigation = "2.9.6"
 okhttp = "5.4.0"
 optimizelyAndroidSdk = "5.1.1"
 orgJacocoCore = "0.8.15"
 orgJson = "20231013"
 perfPlugin = "2.0.2"
+permutiveCore = "1.12.0"
+permutiveGoogleAds = "2.2.0"
 splashscreen = "1.2.0"
 
 # Plugin Versions
@@ -97,19 +97,20 @@ detekt = "2.0.0-alpha.5"
 devtoolsKsp = "2.3.7"
 kotlinter = "5.6.0"
 kotlinPlugin = "2.4.10"
-playerActivityIndicatorOverlay = "2.3.5"
+playerActivityIndicatorOverlay = "2.4.4"
 playerBlock = "2.22.3-0"
-playerCommon = "7.6.0"
-playerControlsOverlay = "5.2.2"
-playerCore = "6.5.3"
-playerErrorOverlay = "4.1.0"
-playerUiCommon = "4.4.1"
-playerUiCore = "3.15.0"
+playerCommon = "8.0.0"
+playerControlsOverlay = "7.1.1"
+playerCore = "9.2.0"
+playerErrorOverlay = "4.4.0"
+playerUiCommon = "7.1.1"
+playerUiCore = "5.2.0"
 playServicesAds = "25.0.0"
 playServicesGcm = "17.0.0"
+prebidMobile = "3.4.1"
 preferenceKtx = "1.2.0"
-previewThumbnailOverlay = "3.7.5"
-progressReporter = "2.4.1"
+previewThumbnailOverlay = "3.9.4"
+progressReporter = "2.4.17"
 recyclerview = "1.2.1"
 retrofit2KotlinxSerializationConverter = "1.0.0"
 robolectric = "4.16.1"
@@ -122,13 +123,13 @@ squareupRetrofit = "3.0.0"
 stdLibBlock = "2.22.1-4"
 swiperefreshlayout = "1.1.0"
 timber = "5.0.1"
-trackselectionOverlay = "3.5.5"
+trackselectionOverlay = "3.7.0"
 turbine = "1.0.0"
 paparazzi = "2.0.0-alpha05"
 uiautomator = "2.3.0"
-urbanairshipAutomation = "20.4.0"
+urbanairship = "20.4.0"
 userprofile = "3.0.1"
-verticalPlayerControlsOverlay = "4.0.5"
+verticalPlayerControlsOverlay = "4.0.22"
 webkit = "1.5.0"
 window = "1.3.0"
 workRuntime = "2.7.1"
@@ -181,6 +182,7 @@ androidx-runtime-livedata = { module = "androidx.compose.runtime:runtime-livedat
 androidx-security-crypto = { module = "androidx.security:security-crypto", version.ref = "securityCrypto" }
 androidx-splashscreen = { module = "androidx.core:core-splashscreen", version.ref = "splashscreen"}
 androidx-swiperefreshlayout = { module = "androidx.swiperefreshlayout:swiperefreshlayout", version.ref = "swiperefreshlayout" }
+androidx-test-core = { module = "androidx.test:core", version.ref = "coreKtxVersion" }
 androidx-uiautomator = { module = "androidx.test.uiautomator:uiautomator", version.ref = "uiautomator" }
 androidx-window = { module = "androidx.window:window", version.ref = "window" }
 androidx-work-runtime = { module = "androidx.work:work-runtime", version.ref = "workRuntime" }
@@ -195,16 +197,17 @@ browser = { module = "androidx.browser:browser", version.ref = "browser" }
 compose-bom = { module = "androidx.compose:compose-bom", version.ref = "composeBom" }
 compose-lint-checks = { module = "com.slack.lint.compose:compose-lint-checks", version.ref = "composeLintChecks" }
 constraintlayout = { module = "androidx.constraintlayout:constraintlayout", version.ref = "constraintlayout" }
-converter-moshi = { module = "com.squareup.retrofit2:converter-moshi", version.ref = "squareupRetrofit" }
 core-ktx = { module = "androidx.core:core-ktx", version.ref = "coreKtx" }
 credentials = { module = "androidx.credentials:credentials", version.ref = "credentials" }
 googleid = { module = "com.google.android.libraries.identity.googleid:googleid", version.ref = "googleid" }
+gson = { module = "com.google.code.gson:gson", version.ref = "gson" }
 desugar_jdk_libs = { module = "com.android.tools:desugar_jdk_libs", version.ref = "desugar_jdk_libs" }
 firebase-analytics = { module = "com.google.firebase:firebase-analytics" }
 firebase-bom = { module = "com.google.firebase:firebase-bom", version.ref = "firebaseBom" }
 firebase-config = { module = "com.google.firebase:firebase-config" }
 firebase-crashlytics = { module = "com.google.firebase:firebase-crashlytics" }
 firebase-crashlytics-gradle = { module = "com.google.firebase:firebase-crashlytics-gradle", version.ref = "firebaseCrashlyticsGradle" }
+firebase-messaging = { module = "com.google.firebase:firebase-messaging" }
 firebase-perf = { module = "com.google.firebase:firebase-perf" }
 freeview-block = { module = "com.turner.top:freeview-block", version.ref = "freeviewBlock" }
 glide = { module = "com.github.bumptech.glide:glide", version.ref = "glide" }
@@ -213,7 +216,6 @@ glide-okhttp3-integration = { module = "com.github.bumptech.glide:okhttp3-integr
 glob = { module = "com.hrakaroo:glob", version.ref = "glob" }
 google-services = { module = "com.google.gms:google-services", version.ref = "googleServices" }
 gradle = { module = "com.android.tools.build:gradle", version.ref = "gradle" }
-gson = { module = "com.google.code.gson:gson", version.ref = "gson" }
 hilt-android-compiler = { module = "com.google.dagger:hilt-android-compiler", version.ref = "hilt" }
 hilt-android = { module = "com.google.dagger:hilt-android", version.ref = "hilt" }
 hilt-android-gradle-plugin = { module = "com.google.dagger:hilt-android-gradle-plugin", version.ref = "hilt" }
@@ -240,8 +242,6 @@ media-melon = { module = "com.wbd.player.plugins:mediamelon", version.ref = "med
 mockito-core = { module = "org.mockito:mockito-core", version.ref = "mockitoCore" }
 mockito-kotlin = { module = "org.mockito.kotlin:mockito-kotlin", version.ref = "mockitoKotlin" }
 mockk = { module = "io.mockk:mockk", version.ref = "mockk" }
-moshi-kotlin-codegen = { module = "com.squareup.moshi:moshi-kotlin-codegen", version.ref = "moshiKotlinCodegen" }
-moshi = { module = "com.squareup.moshi:moshi", version.ref = "moshi" }
 mux = { module = "com.wbd.player.plugins:mux", version.ref = "mux" }
 okhttp = { module = "com.squareup.okhttp3:okhttp" }
 okhttp-bom = { module = "com.squareup.okhttp3:okhttp-bom", version.ref = "okhttp" }
@@ -251,8 +251,11 @@ optimizely-android-sdk = { module = "com.optimizely.ab:android-sdk", version.ref
 org-jacoco-core = { module = "org.jacoco:org.jacoco.core", version.ref = "orgJacocoCore" }
 org-json = { module = "org.json:json", version.ref = "orgJson" }
 perf-plugin = { module = "com.google.firebase:perf-plugin", version.ref = "perfPlugin" }
+permutive-core = { module = "com.permutive.android:core", version.ref = "permutiveCore" }
+permutive-google-ads = { module = "com.permutive.android:google-ads", version.ref = "permutiveGoogleAds" }
 play-services-ads = { module = "com.google.android.gms:play-services-ads", version.ref = "playServicesAds" }
 play-services-gcm = { module = "com.google.android.gms:play-services-gcm", version.ref = "playServicesGcm" }
+prebid-mobile-sdk = { module = "org.prebid:prebid-mobile-sdk", version.ref = "prebidMobile" }
 player-activity-indicator-overlay = { module = "com.wbd.player.overlays.beam:player-activity-indicator-overlay", version.ref = "playerActivityIndicatorOverlay" }
 player-block = { module = "com.turner.top:player-block", version.ref = "playerBlock" }
 player-common = { module = "com.wbd.player:player-common", version.ref = "playerCommon" }
@@ -265,7 +268,6 @@ preview-thumbnail-overlay = { module = "com.wbd.player.overlays.beam:preview-thu
 progress-reporter = { module = "com.wbd.player.plugins.beam:progress-reporter", version.ref = "progressReporter" }
 recyclerview = { module = "androidx.recyclerview:recyclerview", version.ref = "recyclerview" }
 retrofit = { module = "com.squareup.retrofit2:retrofit", version.ref = "squareupRetrofit" }
-retrofit2-converter-gson = { module = "com.squareup.retrofit2:converter-gson", version.ref = "squareupRetrofit" }
 retrofit2-converter-scalars = { module = "com.squareup.retrofit2:converter-scalars", version.ref = "squareupRetrofit" }
 retrofit2-kotlinx-serialization-converter = { module = "com.jakewharton.retrofit:retrofit2-kotlinx-serialization-converter", version.ref = "retrofit2KotlinxSerializationConverter" }
 robolectric = { module = "org.robolectric:robolectric", version.ref = "robolectric" }
@@ -279,7 +281,8 @@ trackselection-overlay = { module = "com.wbd.player.overlays.beam:trackselection
 turbine = { module = "app.cash.turbine:turbine", version.ref = "turbine" }
 ui = { module = "androidx.compose.ui:ui" }
 ui-tooling = { module = "androidx.compose.ui:ui-tooling" }
-urbanairship-automation = { module = "com.urbanairship.android:urbanairship-automation", version.ref = "urbanairshipAutomation" }
+urbanairship-automation = { module = "com.urbanairship.android:urbanairship-automation", version.ref = "urbanairship" }
+urbanairship-fcm = { module = "com.urbanairship.android:urbanairship-fcm", version.ref = "urbanairship" }
 userprofile = { module = "com.adobe.marketing.mobile:userprofile", version.ref = "userprofile" }
 vertical-player-controls-overlay = { module = "com.wbd.player.overlays.beam:vertical-player-controls-overlay", version.ref = "verticalPlayerControlsOverlay" }
 webkit = { module = "androidx.webkit:webkit", version.ref = "webkit" }
